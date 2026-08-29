@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gunung Prau 2565 MDPL</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+    
+    :root {
+      --biru: #1E3A5F;
+      --oren: #F4A261;
+      --putih: #FEFAE0;
+      --abu: #E9ECEF;
+    }
+
+    body { background: var(--putih); color: #333; line-height: 1.7; }
+
+    /* NAVBAR */
+    nav {
+      background: var(--biru); padding: 15px 20px; position: sticky; top: 0; z-index: 100;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    nav h2 { color: white; }
+    nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 600; }
+    nav a:hover { color: var(--oren); }
+
+    /* HERO */
+    header {
+      background: linear-gradient(to bottom,#1E3A5F,#4a90e2);
+      color: white;
+      text-align: center;
+      padding: 150px 20px;
+    }
+    header h1 { font-size: 55px; margin-bottom: 10px; text-shadow: 2px 2px 5px black; }
+    header p { font-size: 22px; margin-bottom: 25px; }
+    .btn {
+      background: var(--oren); color: white; padding: 14px 30px;
+      border: none; border-radius: 30px; text-decoration: none; font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn:hover { background: white; color: var(--biru); transform: scale(1.05); }
+
+    /* SECTION UMUM */
+    section { padding: 70px 20px; max-width: 1100px; margin: auto; }
+    h2 { text-align: center; color: var(--biru); margin-bottom: 40px; font-size: 35px; }
+
+    /* TENTANG */
+    .tentang { text-align: center; font-size: 18px; }
+
+    /* TABEL INFO */
+    .info-table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+    .info-table td { padding: 15px; border-bottom: 1px solid var(--abu); }
+    .info-table td:first-child { font-weight: 600; color: var(--biru); width: 30%; }
+
+    /* CARD JALUR */
+    .card-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+    .card {
+      background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .card:hover { transform: translateY(-8px); }
+    .card img { width: 100%; height: 220px; object-fit: cover; }
+    .card-content { padding: 20px; }
+    .card-content h3 { color: var(--biru); margin-bottom: 10px; }
+
+    /* GALERI */
+    .galeri { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+    .galeri img { width: 100%; border-radius: 12px; transition: 0.3s; }
+    .galeri img:hover { transform: scale(1.05); }
+
+    /* TIPS */
+    .tips { background: var(--abu); border-radius: 15px; padding: 30px; }
+    .tips ul { list-style: none; }
+    .tips li { margin-bottom: 12px; padding-left: 25px; position: relative; }
+    .tips li::before { content: "✓"; color: var(--oren); position: absolute; left: 0; font-weight: bold; }
+
+    /* FOOTER */
+    footer { background: var(--biru); color: white; text-align: center; padding: 40px 20px; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>PENDAKI PRAU</h2>
+    <div>
+      <a href="#tentang">Tentang</a>
+      <a href="#info">Info</a>
+      <a href="#jalur">Jalur</a>
+      <a href="#galeri">Galeri</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header>
+    <h1>GUNUNG PRAU</h1>
+    <p>Negeri di Atas Awan - 2565 MDPL</p>
+    <a href="#jalur" class="btn">Mulai Pendakian</a>
+  </header>
+
+  <!-- TENTANG -->
+  <section id="tentang">
+    <h2>Tentang Gunung Prau</h2>
+    <p class="tentang">
+      Gunung Prau adalah gunung favorit pendaki pemula di Jawa Tengah. 
+      Dengan ketinggian 2.565 mdpl, kamu bisa lihat lautan awan, golden sunrise, 
+      dan view 360° ke Sindoro, Sumbing, Merbabu. Estimasi pendakian cuma 2-3 jam!
+    </p>
+  </section>
+
+  <!-- INFO -->
+  <section id="info">
+    <h2>Info Pendakian</h2>
+    <table class="info-table">
+      <tr><td>Ketinggian</td><td>2.565 MDPL</td></tr>
+      <tr><td>Lama Pendakian</td><td>2 - 3 Jam</td></tr>
+      <tr><td>Tingkat</td><td>Mudah - Sedang</td></tr>
+      <tr><td>HTM</td><td>Rp 20.000 / orang</td></tr>
+      <tr><td>Basecamp</td><td>Patak Banteng, Kalilembu, Dieng</td></tr>
+    </table>
+  </section>
+
+  <!-- JALUR -->
+  <section id="jalur">
+    <h2>Jalur Pendakian Populer</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="d:\Downloads\patak banteng landmark.jpg" alt="Patak Banteng">
+        <div class="card-content">
+          <h3>Via Patak Banteng</h3>
+          <p>Jalur paling populer. 2.5 jam. Fasilitas lengkap: warung, toilet, area camp luas.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="d:\Downloads\Mount Prau.jpg" alt="Kalilembu">
+        <div class="card-content">
+          <h3>Via Kalilembu</h3>
+          <p>Track landai dan teduh. Cocok untuk keluarga & pemula. View kebun warga.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="d:\Downloads\download (3).jpg" alt="Dieng">
+        <div class="card-content">
+          <h3>Via Dieng</h3>
+          <p>Bisa sekalian wisata Dieng. Jalur lebih panjang tapi pemandangannya bagus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section id="galeri">
+    <h2>Galeri</h2>
+    <div class="galeri">
+      <img src="d:\Downloads\Savvana.jpg" alt="Sunrise">
+      <img src="d:\Downloads\download.jpg" alt="Awan">
+      <img src="d:\Downloads\Prau Mountain Top.jpg" alt="Puncak">
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section>
+    <h2>Tips Pendakian</h2>
+    <div class="tips">
+      <ul>
+        <li>Bawa jaket tebal + jas hujan. Suhu bisa 10°C</li>
+        <li>Start jam 12 malam biar dapat sunrise jam 5:30</li>
+        <li>Jangan buang sampah. Bawa turun lagi</li>
+        <li>Sewa alat di basecamp mulai Rp 25.000</li>
+        <li>Bulan terbaik: April - Oktober</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>Kontak Basecamp Patak Banteng</h3>
+    <p>WA: 08xx-xxxx-xxxx | IG: @infogunungprau</p>
+    <p style="margin-top:15px;">© 2026 Pendaki Prau.</p>
+  </footer>
+
+</body>
+</html>
